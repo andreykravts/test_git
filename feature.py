@@ -6,3 +6,6 @@ while(True):
     else:
         print("Congrats you have entered a number greater than 100")
         break
+
+def payment():
+    print("Payment for friend")
