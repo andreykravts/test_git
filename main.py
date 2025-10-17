@@ -16,3 +16,5 @@ def main():
 
 def weather():
     print("It's raining today")
+def payment():
+    print("Payment")

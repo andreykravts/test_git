@@ -9,3 +9,5 @@ while(True):
 
 def weather():
     print("It's raining today")
+def payment():
+    print("Payment for friend")
