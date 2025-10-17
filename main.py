@@ -14,5 +14,7 @@ def main():
     for i in range(10):
         print("I love programming")
 
+def weather():
+    print("It's raining today")
 def payment():
     print("Payment")

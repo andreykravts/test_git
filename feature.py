@@ -7,5 +7,7 @@ while(True):
         print("Congrats you have entered a number greater than 100")
         break
 
+def weather():
+    print("It's raining today")
 def payment():
     print("Payment for friend")
